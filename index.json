@@ -1,0 +1,17 @@
+{
+  "name": "PixiBB 修复源",
+  "apiVersion": 2,
+  "sources": [
+    {
+      "key": "pixibb2",
+      "name": "PixiBB(修复)",
+      "version": "0.0.7",
+      "minAppVersion": "0.9.2",
+      "type": "comic",
+      "category": "gallery",
+      "file": "pixibb.js",
+      "sha256": "74183634d0c60f0f206063bba65921d013adee9ebe45c625d8297e6df9dbe041",
+      "description": "改用 rest_route 形式调用 WordPress REST API，绕过 Cloudflare 对 /wp-json/ 路径的 403"
+    }
+  ]
+}
